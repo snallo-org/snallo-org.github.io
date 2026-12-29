@@ -16,13 +16,20 @@
     }
     @media (prefers-color-scheme: dark) {
       body { background: #221e1c; color: #efe7e1; }
-      a { color: #f0a988; }
     }
-    main { max-width: 32rem; padding: 2rem; text-align: center; }
+    main { box-sizing: border-box; width: 100%; max-width: 56rem; padding: 2rem 1rem; text-align: center; }
     h1 { font-size: 3rem; margin: 0 0 .5rem; letter-spacing: -.02em; }
     .tag { font-size: 1.25rem; line-height: 1.5; margin: 0 0 1.5rem; }
     .sv { font-style: italic; opacity: .75; }
     a { color: #c2603a; }
+    @media (prefers-color-scheme: dark) { a { color: #f0a988; } }
+    h2 { margin: 3rem 0 .5rem; }
+    .note { margin: 0 0 1.5rem; opacity: .75; }
+    table { width: 100%; table-layout: fixed; border-collapse: collapse; text-align: left; line-height: 1.4; }
+    th, td { padding: .5rem .6rem; border-bottom: 1px solid #8884; vertical-align: top; overflow-wrap: break-word; hyphens: auto; }
+    .group { padding-top: 1.75rem; font-size: 1.1rem; }
+    td:first-child, td:nth-child(2) { font-weight: 600; }
+    @media (max-width: 40rem) { table { font-size: .85rem; } th, td { padding: .45rem .3rem; } }
   </style>
 </head>
 <body>
@@ -35,6 +42,72 @@
     </p>
     <p>Coming soon. Follow along on
       <a href="https://github.com/snallo-org">GitHub</a>.</p>
+    <h2 id="words">How to speak snallo</h2>
+    <p class="note">Words we use, or plan to use. Not everything is built yet, and the words may change.</p>
+    <table aria-labelledby="words">
+      <thead>
+        <tr><th scope="col">Say in English</th><th scope="col">Say in Swedish</th><th scope="col">What it means</th></tr>
+      </thead>
+      <tbody>
+        <tr><th class="group" colspan="3" scope="rowgroup">Snalls</th></tr>
+        <tr><td>a snall, the snall, two snalls</td><td lang="sv">en snall, snallen, två snallar</td><td>A message on snallo</td></tr>
+        <tr><td>to snall, I snalled, I have snalled</td><td lang="sv">att snalla, jag snallade, jag har snallat</td><td>To send a message on snallo</td></tr>
+        <tr><td>Snall me!</td><td lang="sv">Snalla mig!</td><td>Send me a message</td></tr>
+        <tr><td>I snalled you</td><td lang="sv">Jag snallade dig</td><td>I sent you a message</td></tr>
+        <tr><td>You have a snall</td><td lang="sv">Du har en snall</td><td>There is a message for you</td></tr>
+        <tr><td>Snall me back</td><td lang="sv">Snalla tillbaka</td><td>Answer my message</td></tr>
+        <tr><td>Let’s snall!</td><td lang="sv">Vi snallas!</td><td>Let’s keep in touch on snallo</td></tr>
+        <tr><td>Write a snall</td><td lang="sv">Skriv en snall</td><td>Write a message</td></tr>
+        <tr><td>Edit a snall</td><td lang="sv">Ändra en snall</td><td>Change what you have written</td></tr>
+        <tr><td>to unsnall</td><td lang="sv">att avsnalla</td><td>To delete a message that you have sent</td></tr>
+        <tr><td>a snallstorm</td><td lang="sv">en snallstorm</td><td>Very many messages at once</td></tr>
+      </tbody>
+      <tbody>
+        <tr><th class="group" colspan="3" scope="rowgroup">People</th></tr>
+        <tr><td>a Snallian, two Snallians</td><td lang="sv">en snallian, två snallianer</td><td>Someone who has an account on snallo</td></tr>
+        <tr><td>Are you a Snallian?</td><td lang="sv">Är du snallian?</td><td>Do you have an account on snallo?</td></tr>
+        <tr><td>a guest</td><td lang="sv">en gäst</td><td>Someone who has been invited to a channel, but has no account yet</td></tr>
+        <tr><td>a member</td><td lang="sv">en medlem</td><td>Someone who takes part in a channel. A Snallian can be a member of many channels</td></tr>
+        <tr><td>an owner</td><td lang="sv">en ägare</td><td>Someone who decides over a channel, and can invite others to it</td></tr>
+        <tr><td>an inviter</td><td lang="sv">en inbjudare</td><td>Someone who has invited you</td></tr>
+        <tr><td>a moderator</td><td lang="sv">en moderator</td><td>Someone who helps when a message is unkind</td></tr>
+        <tr><td>an admin</td><td lang="sv">en administratör</td><td>Someone who runs a snallo server</td></tr>
+      </tbody>
+      <tbody>
+        <tr><th class="group" colspan="3" scope="rowgroup">The Tree</th></tr>
+        <tr><td>the Snallo Tree, the Tree</td><td lang="sv">Snalloträdet, Trädet</td><td>Everything on snallo, arranged as a tree</td></tr>
+        <tr><td>a branch, two branches</td><td lang="sv">en gren, två grenar</td><td>A place in the Tree that can have more branches, and leaves</td></tr>
+        <tr><td>a leaf, two leaves</td><td lang="sv">ett löv, två löv</td><td>A place at the end of a branch, where things happen. A channel is a leaf</td></tr>
+        <tr><td>a leaf type</td><td lang="sv">en lövtyp</td><td>What kind of leaf it is, such as a channel or a blog</td></tr>
+        <tr><td>a path</td><td lang="sv">en väg</td><td>The way through the Tree, from branch to branch</td></tr>
+        <tr><td>a leaf path</td><td lang="sv">en lövväg</td><td>A path that ends with a leaf</td></tr>
+        <tr><td>a channel</td><td lang="sv">en kanal</td><td>A leaf where members snall each other</td></tr>
+        <tr><td>a blog</td><td lang="sv">en blogg</td><td>A leaf with longer texts that others can read</td></tr>
+        <tr><td>a homepage</td><td lang="sv">en hemsida</td><td>A leaf that is a web page</td></tr>
+        <tr><td>a to-do list</td><td lang="sv">en att göra-lista</td><td>A leaf with things to do, that members can mark as done</td></tr>
+      </tbody>
+      <tbody>
+        <tr><th class="group" colspan="3" scope="rowgroup">Getting in</th></tr>
+        <tr><td>an invitation, an invite</td><td lang="sv">en inbjudan, en invajt</td><td>What you need to get in. It belongs to a channel</td></tr>
+        <tr><td>an invitation link</td><td lang="sv">en inbjudningslänk</td><td>A link that lets one person in, once</td></tr>
+        <tr><td>to invite someone</td><td lang="sv">att bjuda in någon, att invajta någon</td><td>To send someone an invitation</td></tr>
+        <tr><td>to join</td><td lang="sv">att gå med, att joina</td><td>To use an invitation and get in</td></tr>
+        <tr><td>a device</td><td lang="sv">en enhet</td><td>A phone, a tablet or a computer where you use snallo</td></tr>
+        <tr><td>to add a device</td><td lang="sv">att lägga till en enhet</td><td>To use snallo on one more phone, tablet or computer</td></tr>
+        <tr><td>a device key</td><td lang="sv">en enhetsnyckel</td><td>A secret in your device that shows snallo that it is you</td></tr>
+      </tbody>
+      <tbody>
+        <tr><th class="group" colspan="3" scope="rowgroup">Kindness</th></tr>
+        <tr><td>kind</td><td lang="sv">snäll</td><td>What everyone on snallo must be</td></tr>
+        <tr><td>Be kind!</td><td lang="sv">Var snäll!</td><td>The most important rule</td></tr>
+        <tr><td>Everyone must be kind</td><td lang="sv">Alla måste vara snälla</td><td>The same rule, for all of us</td></tr>
+        <tr><td>kindness</td><td lang="sv">snällhet</td><td>What snallo is for</td></tr>
+        <tr><td>unkind</td><td lang="sv">osnäll</td><td>What nobody on snallo may be</td></tr>
+        <tr><td>to report a snall</td><td lang="sv">att anmäla en snall</td><td>To tell a moderator that a message is unkind</td></tr>
+        <tr><td>a warning</td><td lang="sv">en varning</td><td>What you get if you have been unkind</td></tr>
+        <tr><td>to be banned</td><td lang="sv">att bli avstängd</td><td>What happens if you go on being unkind</td></tr>
+      </tbody>
+    </table>
   </main>
 </body>
 </html>
