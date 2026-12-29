@@ -45,7 +45,10 @@
       <span class="sv">(everyone must be kind)</span>.
     </p>
     <p>Coming soon. Follow along on
-      <a href="https://github.com/snallo-org">GitHub</a>.</p>
+      <a href="https://github.com/snallo-org">GitHub</a>.
+      <a href="#words">How to speak snallo</a>.
+      <a href="#agreement">End-user agreement</a>.
+      <a href="#security">Security model</a>.</p>
     <h2 id="words">How to speak snallo</h2>
     <p class="note">Words we use, or plan to use. Not everything is built yet, and the words may change.</p>
     <table aria-labelledby="words">
@@ -88,6 +91,8 @@
         <tr><td>a path</td><td lang="sv">en väg</td><td>The way through the Tree, from branch to branch</td></tr>
         <tr><td>a leaf path</td><td lang="sv">en lövväg</td><td>A path that ends with a leaf</td></tr>
         <tr><td>a channel</td><td lang="sv">en kanal</td><td>A leaf where members snall each other</td></tr>
+        <tr><td>an open channel</td><td lang="sv">en öppen kanal</td><td>A channel that all Snallians can find and read</td></tr>
+        <tr><td>a private channel</td><td lang="sv">en privat kanal</td><td>A channel that only its members can see and read</td></tr>
         <tr><td>a blog</td><td lang="sv">en blogg</td><td>A leaf with longer texts that others can read</td></tr>
         <tr><td>a snallopage</td><td lang="sv">en snallosida</td><td>A leaf that is a web page</td></tr>
         <tr><td>a to-do list</td><td lang="sv">en att göra-lista</td><td>A leaf with things to do, that members can mark as done</td></tr>
@@ -145,6 +150,34 @@
       </ul>
       <h3>What we cannot promise</h3>
       <p>That snallo always works, or that nothing is ever lost.</p>
+    </div>
+    <h2 id="security">Security model</h2>
+    <p class="note">A draft for discussion. snallo is at an early stage.</p>
+    <div class="agreement">
+      <h3>How it works today</h3>
+      <ul>
+        <li>Everything between you and snallo is sent over HTTPS, so nobody on the way can read it.</li>
+        <li>There are no passwords that can be guessed, reused or stolen. Each client has a key of its own instead.</li>
+        <li>In a web browser, the key is kept so that it can be used but not read, not even by snallo.</li>
+        <li>An invitation link works once, and only for 7 days.</li>
+        <li>Someone who steals what is saved on the server still cannot use it to sign in as you.</li>
+        <li>The server limits how many times a stranger can try to get in.</li>
+      </ul>
+      <h3>What we aim for</h3>
+      <ul>
+        <li>End-to-end encryption, so that only the members of a private channel can read it, and not even those who run the server.</li>
+        <li>You can see all your clients, and shut out one that you have lost.</li>
+        <li>Everything on snallo needs an account, also open channels and blogs. That makes it harder for AI bots to train on what you write.</li>
+        <li>As little as possible is saved about you, and what is deleted also disappears from the backups in the end.</li>
+      </ul>
+      <h3>What you should know</h3>
+      <ul>
+        <li>Until snalls are end-to-end encrypted, whoever runs the server can read them. Do not write secrets on snallo.</li>
+        <li>Anyone who can read what you write can also copy it. In an open channel, that is every Snallian.</li>
+        <li>Someone who can use your unlocked phone or computer can also use your snallo.</li>
+        <li>No system is safe from all attacks. If it happens to us, we tell you.</li>
+      </ul>
+      <p>Have you found a weakness? <a href="https://github.com/snallo-org/snallo-reqt/security/advisories/new">Tell us privately</a>.</p>
     </div>
   </main>
 </body>
