@@ -47,6 +47,7 @@
     <p>Coming soon. Follow along on
       <a href="https://github.com/snallo-org">GitHub</a>.
       <a href="#words">How to speak snallo</a>.
+      <a href="#direct">Direct messages</a>.
       <a href="#agreement">End-user agreement</a>.
       <a href="#security">Security model</a>.</p>
     <h2 id="words">How to speak snallo</h2>
@@ -96,6 +97,8 @@
         <tr><td>a channel</td><td lang="sv">en kanal</td><td>A leaf where members snall each other</td></tr>
         <tr><td>an open channel</td><td lang="sv">en öppen kanal</td><td>A channel that all Snallians can find and read</td></tr>
         <tr><td>a private channel</td><td lang="sv">en privat kanal</td><td>A channel that only its members can see and read</td></tr>
+        <tr><td>a direct message, a DM</td><td lang="sv">ett direktmeddelande, ett DM</td><td>A snall that only one other Snallian can read</td></tr>
+        <tr><td>a linked channel</td><td lang="sv">en länkad kanal</td><td>A channel for direct messages between two Snallians. Each of them has a path of their own to it</td></tr>
         <tr><td>a blog</td><td lang="sv">en blogg</td><td>A leaf with longer texts that others can read</td></tr>
         <tr><td>a snallopage</td><td lang="sv">en snallosida</td><td>A leaf that is a web page</td></tr>
         <tr><td>a to-do list</td><td lang="sv">en att göra-lista</td><td>A leaf with things to do, that members can mark as done</td></tr>
@@ -124,6 +127,29 @@
         <tr><td>to be banned</td><td lang="sv">att bli avstängd</td><td>What happens if you go on being unkind</td></tr>
       </tbody>
     </table>
+    <h2 id="direct">Direct messages</h2>
+    <p class="note">To do: this is how we plan it. It is not built yet, and may change.</p>
+    <div class="agreement">
+      <h3>How it will work</h3>
+      <ul>
+        <li>You ask another Snallian if you can snall each other directly. Choose a name in the list of members, and you do not need to know the userid.</li>
+        <li>The other one answers yes or no. Nobody can write before the answer is yes.</li>
+        <li>You then share a linked channel. If you are <code>alma</code> and your friend is <code>bo</code>, you find it at <code>/snallian/alma/dm/bo</code>, and Bo finds the same channel at <code>/snallian/bo/dm/alma</code>.</li>
+        <li>You both own it, and nobody else can be invited. If you want to be more than two, create a private channel.</li>
+      </ul>
+      <h3>How we keep it kind</h3>
+      <ul>
+        <li>The question has no text of its own, so nobody can use it to write something unkind to you.</li>
+        <li>It is always fine to say no. The one who asked is not told, and sees only that there is no answer yet.</li>
+        <li>Someone you have said no to cannot ask you again. But you can ask them, if you change your mind.</li>
+        <li>There is a limit for how many questions without an answer you can have at the same time.</li>
+      </ul>
+      <h3>What you should know</h3>
+      <ul>
+        <li>Until snalls are end-to-end encrypted, whoever runs the server can read direct messages too.</li>
+        <li>We have not decided yet how you stop a direct channel that has become unkind.</li>
+      </ul>
+    </div>
     <h2 id="agreement">End-user agreement</h2>
     <p class="note">A draft for discussion. It does not apply yet.</p>
     <div class="agreement">
