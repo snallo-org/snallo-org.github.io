@@ -33,6 +33,9 @@
     .agreement h3 { margin: 1.75rem 0 .5rem; }
     .agreement ul { margin: 0; padding-left: 1.25rem; }
     .agreement li { margin: .4rem 0; }
+    details { margin: .75rem 0; }
+    summary { cursor: pointer; }
+    details ul { margin-top: .5rem; }
     @media (max-width: 40rem) { table { font-size: .85rem; } th, td { padding: .45rem .3rem; } }
   </style>
 </head>
@@ -49,7 +52,9 @@
       <a href="#words">How to speak snallo</a>.
       <a href="#direct">Direct messages</a>.
       <a href="#agreement">End-user agreement</a>.
-      <a href="#security">Security model</a>.</p>
+      <a href="#security">Security model</a>.
+      <a href="#gdpr">Your personal data</a>
+      (<a href="#gdpr-sv" lang="sv">på svenska</a>).</p>
     <h2 id="words">How to speak snallo</h2>
     <p class="note">Words we use, or plan to use. Not everything is built yet, and the words may change.</p>
     <table aria-labelledby="words">
@@ -175,7 +180,7 @@
         <li>If someone is unkind, flag the snall instead of being unkind back.</li>
         <li>Keep your clients and your invitation links to yourself.</li>
         <li>Do not try to break snallo. If you find a weakness, tell us.</li>
-        <li>Be at least 13 years old, or have a parent who says yes.</li>
+        <li>Be at least 13 years old.</li>
       </ul>
       <h3>What we cannot promise</h3>
       <p>That snallo always works, or that nothing is ever lost.</p>
@@ -208,6 +213,150 @@
       </ul>
       <p>Have you found a weakness? <a href="https://github.com/snallo-org/snallo-reqt/security/advisories/new">Tell us privately</a>.</p>
     </div>
+    <h2 id="gdpr">Your personal data (GDPR)</h2>
+    <p class="note">The General Data Protection Regulation gives you rights. Open a point to read more. <a href="#gdpr-sv" lang="sv">På svenska</a>.</p>
+    <div class="agreement">
+      <details>
+        <summary><strong>Who is responsible?</strong> Björn Regnell, as a private person.</summary>
+          <ul>
+            <li>Write to <a href="mailto:snallo@bjornregnell.se">snallo@bjornregnell.se</a> about anything that has to do with your personal data.</li>
+            <li>If snallo becomes an association, it will be responsible instead. We tell you before that happens.</li>
+          </ul>
+      </details>
+      <details>
+        <summary><strong>What do we save?</strong> Your name and userid, what you write, and your mail address if you have given it.</summary>
+          <ul>
+            <li>About you: your name, your userid, when you joined and who invited you. If someone made a link only for you, also the name they wrote for you.</li>
+            <li>What you write, with the time. Earlier versions of what you have changed, and what you have deleted, are also kept for a while, see below.</li>
+            <li>Which channels you are a member of, how far you have read in them, and whom you have asked about snalling directly and what they answered.</li>
+            <li>For each of your clients: a public key, which cannot be used to get in, and when the client was added.</li>
+            <li>We do not save where you connect from (your IP address). It is only in the memory of the server for a while, to stop those who try to get in many times. If something goes wrong, it may end up in an error log.</li>
+            <li>In your own web browser: your key, your language, and what you have written but not sent yet. There are no cookies, and nothing that tracks you.</li>
+          </ul>
+      </details>
+      <details>
+        <summary><strong>Why?</strong> So that snallo can work and be kind. Never for ads.</summary>
+          <ul>
+            <li>We need your name, userid and what you write to give you the service that you asked for when you joined. The legal ground is an agreement (GDPR, Article 6.1 b).</li>
+            <li>We save who invited whom, and limit attempts to get in, to keep snallo safe and kind. The legal ground is legitimate interest (Article 6.1 f).</li>
+            <li>Your mail address is voluntary, and only used to help you get back in. The legal ground is your consent (Article 6.1 a). You take it back by removing the address in the settings.</li>
+            <li>No decisions about you are made by a computer on its own, and we make no profiles of people.</li>
+          </ul>
+      </details>
+      <details>
+        <summary><strong>Who can see it?</strong> Those you share a channel with. We sell nothing to anyone.</summary>
+          <ul>
+            <li>The members of a channel see your name, your userid and what you write there. In an open channel, that is every Snallian.</li>
+            <li>Until snalls are end-to-end encrypted, whoever runs the server could read them. We do not read private channels.</li>
+          </ul>
+      </details>
+      <details>
+        <summary><strong>For how long?</strong> What you delete is gone for good after 30 days, and from our backups within 90 days.</summary>
+          <ul>
+            <li>When you delete or change something, others stop seeing the old text at once. After 30 days it is removed from the server too.</li>
+            <li>We are still building the part that does this. It has to be ready on 30 January 2027, when the first deleted snalls are 30 days old. Until the backups have been changed too, a backup can be up to 12 months old.</li>
+            <li>Everything else is kept for as long as you are a Snallian.</li>
+          </ul>
+      </details>
+      <details>
+        <summary><strong>Who helps us?</strong> Right now one.com and Hetzner. This can change.</summary>
+          <ul>
+            <li>one.com (One.com Group AB, Sweden) runs the machine where the server is, and sends our mails. They state that their data centres are in Europe.</li>
+            <li>Hetzner (Germany) keeps a backup in Germany. It is encrypted before it is sent there, so they cannot read it. There is also a backup in the home of Björn Regnell.</li>
+            <li>This page, but not the app, is on GitHub Pages in the USA. GitHub saves the IP address of those who visit it.</li>
+            <li>We name them so that you know, and not to advertise them.</li>
+          </ul>
+      </details>
+      <details>
+        <summary><strong>What can you ask for?</strong> To see, correct and delete what we have about you.</summary>
+          <ul>
+            <li>You can also get a copy to take with you, object to how we use your data, or ask us to limit it.</li>
+            <li>Write to <a href="mailto:snallo@bjornregnell.se">snallo@bjornregnell.se</a>. It is free, and you get an answer within a month. We do it by hand until it is built into the app.</li>
+            <li>If you are not satisfied, you can <a href="https://www.imy.se/en/individuals/forms-and-e-services/file-a-gdpr-complaint/">complain to IMY</a>, the Swedish Authority for Privacy Protection.</li>
+            <li>If something happens to your data that can harm you, we tell you.</li>
+          </ul>
+      </details>
+      <h3>Read more</h3>
+      <ul>
+        <li><a href="https://www.imy.se/en/individuals/data-protection/">IMY about data protection</a></li>
+        <li><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng">The regulation itself</a></li>
+      </ul>
+      <p>Written on 1 January 2027.</p>
+    </div>
+    <section lang="sv">
+    <h2 id="gdpr-sv">Dina personuppgifter (GDPR)</h2>
+    <p class="note">Dataskyddsförordningen ger dig rättigheter. Öppna en punkt för att läsa mer. <a href="#gdpr" lang="en">In English</a>.</p>
+    <div class="agreement">
+      <details>
+        <summary><strong>Vem ansvarar?</strong> Björn Regnell, som privatperson.</summary>
+          <ul>
+            <li>Skriv till <a href="mailto:snallo@bjornregnell.se">snallo@bjornregnell.se</a> om allt som rör dina personuppgifter.</li>
+            <li>Om snallo blir en förening tar den över ansvaret. Vi berättar det för dig innan det händer.</li>
+          </ul>
+      </details>
+      <details>
+        <summary><strong>Vad sparar vi?</strong> Ditt namn och userid, det du skriver, och din mejladress om du har angett den.</summary>
+          <ul>
+            <li>Om dig: ditt namn, ditt userid, när du gick med och vem som bjöd in dig. Om någon gjorde en länk bara till dig sparas också namnet som de skrev på dig.</li>
+            <li>Det du skriver, med tidpunkt. Tidigare versioner av det du har ändrat, och det du har tagit bort, finns också kvar ett tag, se nedan.</li>
+            <li>Vilka kanaler du är medlem i, hur långt du har läst i dem, och vilka du har frågat om att snalla direkt och vad de svarade.</li>
+            <li>För var och en av dina klienter: en publik nyckel, som inte går att ta sig in med, och när klienten lades till.</li>
+            <li>Vi sparar inte varifrån du ansluter (din IP-adress). Den finns bara i serverns minne ett tag, för att stoppa den som försöker ta sig in många gånger. Om något går fel kan den hamna i en fellogg.</li>
+            <li>I din egen webbläsare: din nyckel, ditt språk, och det du har skrivit men inte skickat än. Det finns inga kakor, och inget som spårar dig.</li>
+          </ul>
+      </details>
+      <details>
+        <summary><strong>Varför?</strong> För att snallo ska fungera och vara snällt. Aldrig för reklam.</summary>
+          <ul>
+            <li>Vi behöver ditt namn, ditt userid och det du skriver för att ge dig tjänsten som du bad om när du gick med. Den rättsliga grunden är avtal (GDPR, artikel 6.1 b).</li>
+            <li>Vi sparar vem som har bjudit in vem, och begränsar försök att ta sig in, för att snallo ska vara tryggt och snällt. Den rättsliga grunden är berättigat intresse (artikel 6.1 f).</li>
+            <li>Din mejladress är frivillig, och används bara för att hjälpa dig in igen. Den rättsliga grunden är ditt samtycke (artikel 6.1 a). Du tar tillbaka det genom att ta bort adressen i inställningarna.</li>
+            <li>Inga beslut om dig fattas av en dator på egen hand, och vi gör inga profiler av människor.</li>
+          </ul>
+      </details>
+      <details>
+        <summary><strong>Vem kan se det?</strong> De som du delar en kanal med. Vi säljer inget till någon.</summary>
+          <ul>
+            <li>Medlemmarna i en kanal ser ditt namn, ditt userid och det du skriver där. I en öppen kanal är det alla snallianer.</li>
+            <li>Tills snallar är totalsträckskrypterade kan den som sköter servern läsa dem. Vi läser inte privata kanaler.</li>
+          </ul>
+      </details>
+      <details>
+        <summary><strong>Hur länge?</strong> Det du tar bort är borta för gott efter 30 dagar, och ur våra backuper inom 90 dagar.</summary>
+          <ul>
+            <li>När du tar bort eller ändrar något slutar andra genast att se den gamla texten. Efter 30 dagar tas den bort även från servern.</li>
+            <li>Vi bygger fortfarande den del som gör det. Den måste vara klar den 30 januari 2027, när de första borttagna snallarna är 30 dagar gamla. Tills backuperna också har ändrats kan en backup vara upp till 12 månader gammal.</li>
+            <li>Allt annat finns kvar så länge du är snallian.</li>
+          </ul>
+      </details>
+      <details>
+        <summary><strong>Vilka hjälper oss?</strong> Just nu one.com och Hetzner. Det kan ändras.</summary>
+          <ul>
+            <li>one.com (One.com Group AB, Sverige) driver maskinen där servern finns, och skickar våra mejl. De uppger att deras datacenter ligger i Europa.</li>
+            <li>Hetzner (Tyskland) förvarar en backup i Tyskland. Den krypteras innan den skickas dit, så de kan inte läsa den. Det finns också en backup hemma hos Björn Regnell.</li>
+            <li>Den här sidan, men inte appen, ligger på GitHub Pages i USA. GitHub sparar IP-adressen för dem som besöker den.</li>
+            <li>Vi nämner dem för att du ska veta, och inte för att göra reklam.</li>
+          </ul>
+      </details>
+      <details>
+        <summary><strong>Vad kan du kräva?</strong> Att få se, rätta och radera det vi har om dig.</summary>
+          <ul>
+            <li>Du kan också få en kopia att ta med dig, invända mot hur vi använder dina uppgifter, eller be oss begränsa det.</li>
+            <li>Skriv till <a href="mailto:snallo@bjornregnell.se">snallo@bjornregnell.se</a>. Det är gratis, och du får svar inom en månad. Vi gör det för hand tills det är inbyggt i appen.</li>
+            <li>Är du inte nöjd kan du <a href="https://www.imy.se/privatperson/utfora-arenden/lamna-ett-klagomal/">klaga hos IMY</a>, Integritetsskyddsmyndigheten.</li>
+            <li>Om det händer något med dina uppgifter som kan skada dig berättar vi det.</li>
+          </ul>
+      </details>
+      <h3>Läs mer</h3>
+      <ul>
+        <li><a href="https://www.imy.se/privatperson/dataskydd/dina-rattigheter/">IMY om dina rättigheter</a></li>
+        <li><a href="https://www.imy.se/privatperson/dataskydd/dina-rattigheter/ratt-till-information/">IMY om rätten till information</a></li>
+        <li><a href="https://www.imy.se/globalassets/dokument/ovrigt/barn-och-ungas-rattigheter-pa-digitala-plattformar.pdf">Barns och ungas rättigheter på digitala plattformar (pdf)</a></li>
+        <li><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj/swe">Själva förordningen</a></li>
+      </ul>
+      <p>Skrivet den 1 januari 2027.</p>
+    </div>
+    </section>
   </main>
 </body>
 </html>
